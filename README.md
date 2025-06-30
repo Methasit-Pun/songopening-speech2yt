@@ -67,8 +67,8 @@ Built with a modern Next.js + Tailwind web interface and a Python-powered speech
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/speech2yt.git
-cd speech2yt/python-backend
+git clone https://github.com/Methasit-Pun/songopening-speech2yt.git
+cd songopening-speech2yt
 
 # Install dependencies
 pip install speechrecognition pyttsx3 yt_dlp
